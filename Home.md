@@ -6,7 +6,7 @@
 
 ---
 
-## 📚 Study Notes (organized by topic)
+## Study Notes (organized by topic)
 
 ### Security & Encryption
 - [[AES-GCM Deep Dive]] — symmetric encryption, nonce, auth tag
