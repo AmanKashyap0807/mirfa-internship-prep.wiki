@@ -1,11 +1,18 @@
-# Anatomy 
-- Repo
- - .git
- - .gitignore
- - apps
- - packages
- - turbo.json
- - package.json
+## Anatomy 
+A very common JS/TS Turborepo layout looks like:
+
+apps/
+web/ (Next.js frontend)
+api/ (Node/Express backend)
+
+packages/
+ui/ (shared React components)
+types/ (shared TypeScript types)
+utils/ (shared helpers)
+
+Root: package.json, turbo.json, tsconfig.base.json, .gitignore
+
+Workspaces (pnpm/yarn/npm) are configured in the root package.json (e.g. "workspaces": ["apps/*", "packages/*"]), and Turborepo uses that workspace graph to know how apps depend on packages
 
 single package workspace
 multi package workspace
