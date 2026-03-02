@@ -19,6 +19,8 @@
 - [[MongoDB & Data]] — document model, indexes, connection pooling
 - [[TurboRepo & Monorepos]] — workspaces, build pipeline
 - [[pnpm]] - pnpm workspace in Turborepo
+- [[Node & TS]]
+- [[crypto]] - Built in library used for encryption and decryption
 
 ### System Design
 - [[Scaling Strategies]] — horizontal scaling, caching, queues
