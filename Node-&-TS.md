@@ -165,3 +165,71 @@ output :
 Start
 End
 Timer Done
+
+## Callback hell?
+
+### call back function?
+a function passed into another function to run later
+```js
+setTimeout((=>{
+  console.log("Done");
+}),1000);
+```
+
+### why callbacks exit
+to help node js do asynchronous process
+while reading files , databse queries or network calls.
+
+### Nested callback
+callbase under callback
+
+story
+- read a file
+- then parse it
+- then save it to database
+- then sent response
+
+```js
+readFile("file.txt",(err,data)=>{
+    if(err) throw err;
+    parse(data,(err,parsed)=>{
+        if(err) throw err;
+        save(parsed,(err,saved)=>{
+            if(err) throw err;
+            send(saved);
+        })
+    })
+})
+```
+
+### callback HELL
+nested callbacks that make code hard to read maintain and debug
+looks like pyramid
+also called pyramid of doom
+
+### solution?
+promises
+async/await
+
+#### promise chaining
+readFiles("file.txt")
+    .then(data => parse(data))
+    .then(parsed => save(parsed))
+    .then(saved => send(saved))
+    .catch(err => console.log(err));  
+
+#### async/await
+async function handler(req, reply) {
+  try {
+    const data = await readFile("file.txt");
+    const parsed = await parse(data);
+    const saved = await save(parsed);
+    reply.send(saved);
+  } catch (err) {
+    console.log(err);
+  }
+}
+
+### about?
+call back hell is not about performance
+it is about code readability and maintainability
