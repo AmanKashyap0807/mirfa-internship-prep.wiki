@@ -18,6 +18,7 @@
 - [[Next.js Frontend]] — app router, client vs server components
 - [[MongoDB & Data]] — document model, indexes, connection pooling
 - [[TurboRepo & Monorepos]] — workspaces, build pipeline
+- [[pnpm]] - pnpm workspace in Turborepo
 
 ### System Design
 - [[Scaling Strategies]] — horizontal scaling, caching, queues
