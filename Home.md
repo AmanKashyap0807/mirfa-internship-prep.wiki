@@ -27,4 +27,3 @@
 - [[Scaling Strategies]] — horizontal scaling, caching, queues
 - [[Rate Limiting]] — protecting endpoints
 - [[Key Rotation Design]] — versioning pattern
-

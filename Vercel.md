@@ -56,6 +56,3 @@ In vercel : vercel global infra handle socket, automatically managed, connection
 2. call to encryptPayload function -> gives TxSecureRecord
 
 3. repo.save(record) -> abstraction repository handle -> db save
-
-
-
