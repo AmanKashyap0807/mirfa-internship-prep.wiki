@@ -21,8 +21,10 @@
 - [[pnpm]] - pnpm workspace in Turborepo
 - [[Node & TS]]
 - [[crypto]] - Built in library used for encryption and decryption
+- [[Vercel]] - Deployment platform
 
 ### System Design
 - [[Scaling Strategies]] — horizontal scaling, caching, queues
 - [[Rate Limiting]] — protecting endpoints
 - [[Key Rotation Design]] — versioning pattern
+
