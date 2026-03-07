@@ -27,3 +27,7 @@
 - [[Scaling Strategies]] — horizontal scaling, caching, queues
 - [[Rate Limiting]] — protecting endpoints
 - [[Key Rotation Design]] — versioning pattern
+
+### Extras 
+- [[Improvements]] - Possible improvement in my current implementation filling gaps
+- [[Threat Doc]] - researching and documenting the attack happened on aes-256-gcm so that those gaps can be filled and same vulnerability exploitation can be prevented
